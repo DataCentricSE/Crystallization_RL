@@ -5,6 +5,7 @@ Controlling Crystal Size Distribution (CSD) in batch crystallization processes i
 ## Authors and Affiliations
 
 - Milán László ([laszmilan](https://github.com/laszmilan)), laszmilan00@gmail.com
+- Wenshuai Bai
 - Botond Szilágyi ([botiszilagyi](https://github.com/botiszilagyi)), szilagyi.botond@vbk.bme.hu
 - Alex Kummer ([KummerAdventures](https://github.com/KummerAdventures)), kummer.alex@mk.uni-pannon.hu
 
@@ -62,4 +63,4 @@ For questions or collaboration, please contact the repository owner.
 
 ## Project Support
 
-This project was supported by the János Bolyai Research Scholarship of the Hungarian Academy of Sciences.
+This project was supported by the János Bolyai Research Scholarship of the Hungarian Academy of Sciences (B0/00439/25/6). This research was supported by project no. 157335, funded by the National Research, Development and Innovation Fund of Hungary under the National Research Excellence Programme (STARTING_26).
