@@ -18,6 +18,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - `ddpg/`: Deep Deterministic Policy Gradient (DDPG) implementation for crystallization.
 - `dqn/`: Deep Q-Network (DQN) implementation for crystallization.
 - `ga/`: Genetic Algorithm (GA) implementation for crystallization.
+- `repeated_runs/`: Runs with 20 random seeds, Optuna hyperparameter tuning, a fast (Numba) process model, the tuned settings, results and saved agents.
 
 ## Getting Started
 
@@ -39,7 +40,21 @@ Replace `<algorithm>` with `dqn`, `ddpg`, or `ga` depending on which method you 
 python -m dqn.main
 ```
 
-**Note:** Random seeds are not locked, so results may vary between runs.
+**Note:** Random seeds are not locked in these scripts, so results may vary between runs.
+
+These scripts use the settings in `common/constants.py`. The tuned DQN and DDPG settings are in `repeated_runs/settings/`, and they are used by the scripts below.
+
+## Repeated Runs and Hyperparameter Tuning
+
+```powershell
+pip install -r repeated_runs/requirements.txt
+python repeated_runs/repeat_runs.py dqn --seeds 20 --jobs 6
+python repeated_runs/repeat_runs.py ddpg --seeds 20 --jobs 6
+python repeated_runs/repeat_runs.py ga --seeds 20 --jobs 6
+python repeated_runs/summarize.py runs
+```
+
+These runs use fixed seeds and newer package versions than `requirements.txt` in the root folder, so install them in a separate virtual environment. The Optuna search, the settings, the results and all options are described in [repeated_runs/README.md](repeated_runs/README.md).
 
 ## Contact
 

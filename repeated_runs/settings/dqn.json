@@ -1,0 +1,23 @@
+{
+ "trial": 11,
+ "objective": 28.28,
+ "tuning_seeds": [
+  1000,
+  1001,
+  1002
+ ],
+ "episodes": 5000,
+ "trials": 50,
+ "hyperparameters": {
+  "lr": 0.0001227732513117851,
+  "gamma": 0.10738663497698682,
+  "tau": 0.002418095205743033,
+  "batch_size": 32,
+  "replay_memory": 1024,
+  "eps_decay_episodes": 3200,
+  "eps_end": 0.027588653299838693,
+  "layer1": 160,
+  "layer2": 256,
+  "layer3": 224
+ }
+}

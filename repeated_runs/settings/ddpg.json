@@ -1,0 +1,30 @@
+{
+ "trial": 16,
+ "objective": 105.74834666666668,
+ "tuning_seeds": [
+  1000,
+  1001,
+  1002
+ ],
+ "episodes": 5000,
+ "trials": 50,
+ "hyperparameters": {
+  "lr_actor": 0.0008425159373101612,
+  "lr_critic": 0.0008992959278335846,
+  "actor_layer1": 96,
+  "actor_layer2": 256,
+  "actor_layer3": 128,
+  "critic_layer1": 160,
+  "critic_layer2": 256,
+  "critic_layer3": 64,
+  "buffer_size": 75000,
+  "batch_size": 128,
+  "gamma": 0.08823062524685447,
+  "tau": 0.0038879865871153134,
+  "weight_decay": 2.287344920192852e-05,
+  "noise_initial_sigma": 0.23936875625697954,
+  "noise_final_sigma": 0.06770446238097017,
+  "noise_decay_episodes": 3000,
+  "warmup_transitions": 900
+ }
+}

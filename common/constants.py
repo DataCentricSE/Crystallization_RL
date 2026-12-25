@@ -53,8 +53,8 @@ LR = 1e-3  # Learning rate for the AdamW optimizer (DQN)
 # =========================
 
 CONFIG = {
-    "POPULATION_SIZE": 25,  # Number of individuals in each generation
-    "GENERATIONS": 5,  # Total number of generations to evolve
+    "POPULATION_SIZE": 50,  # Number of individuals in each generation
+    "GENERATIONS": 10,  # Total number of generations to evolve
     "MUTATION_RATE": 0.2,  # Probability that a gene in an offspring mutates
     "CROSSOVER_RATE": 0.8,  # Probability that two parents perform crossover
     "TOURNAMENT_SIZE": 3,  # Number of candidates sampled per tournament selection
